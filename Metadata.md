@@ -1,0 +1,1 @@
+* [Metadata](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/3aeaa8f40149f3e8fba9a31b7aae1ccee58c16ee/templates/about_us/allie.html#L67): data about data (time downloaded, alt text, creator, etc.) Can be viewed for local files by right-clicking and selecting 'Properties'
