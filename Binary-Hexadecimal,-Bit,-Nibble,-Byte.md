@@ -5,4 +5,8 @@
 4. Nibble: 4 bits become nibble. For example, 1010.
 5. Byte: 8 bits become a byte, 1024 bytes become 1 kb.
 
+This is an example of binary, and the number of "1" and "0" is the bit
 ![](https://i.ytimg.com/vi/KC-Z2edct6o/maxresdefault.jpg)
+
+Example of Byte
+![](https://www.researchgate.net/profile/Ozlem_Akinci_Sozer/publication/309168674/figure/fig2/AS:613447184162844@1523268614702/An-example-of-the-kind-of-byte.png)
