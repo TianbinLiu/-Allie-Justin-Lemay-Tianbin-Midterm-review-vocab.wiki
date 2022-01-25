@@ -8,5 +8,5 @@
 This is an example of binary, and the number of "1" and "0" is the bit
 ![](https://i.ytimg.com/vi/KC-Z2edct6o/maxresdefault.jpg)
 
-Example of Byte
+This is an example of Byte, 8 bits become a byte, and 4 bits become a nibble.
 ![](https://www.researchgate.net/profile/Ozlem_Akinci_Sozer/publication/309168674/figure/fig2/AS:613447184162844@1523268614702/An-example-of-the-kind-of-byte.png)
