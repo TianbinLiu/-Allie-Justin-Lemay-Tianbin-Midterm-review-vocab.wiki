@@ -8,7 +8,7 @@ For example:
 * CodeCodeCodeCode
 * }
 * 
-* <input type="button" value="Grade" onclick="AverageGrade();"/>
+* input type="button" value="Grade" onclick="AverageGrade();"/
 
 
 
