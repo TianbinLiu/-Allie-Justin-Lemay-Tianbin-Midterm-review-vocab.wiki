@@ -9,6 +9,7 @@ For example:
 * }
 * 
 * input type="button" value="Grade" onclick="AverageGrade();"/
+* So that we create a button to calculate Average grade by using the word AverageGrade instead to type the code again. That is the example of procedural abstraction.
 
 
 
