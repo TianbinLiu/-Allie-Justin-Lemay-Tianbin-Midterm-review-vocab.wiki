@@ -5,6 +5,6 @@ Example: we can see in this picture that we have multiple python file which sepa
 
 At the start of our website's main.py, we import these blueprints
 
-```from crud.app_crud import app_crud
-
+```
+from crud.app_crud import app_crud
 from crud.app_crud_api import app_crud_api
