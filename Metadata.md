@@ -1,1 +1,4 @@
 * [Metadata](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/3aeaa8f40149f3e8fba9a31b7aae1ccee58c16ee/templates/about_us/allie.html#L67): data about data (time downloaded, alt text, creator, etc.) Can be viewed for local files by right-clicking and selecting 'Properties'
+When describing information contained in lists/dictionaries, can describe the unifying attribute(s) of items. Ex: a list of 28 names that belong to the students in a classroom.
+
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.bytesin.com%2Fwp-content%2Fuploads%2F2017%2F09%2FRemoveEXIFMetadataWindows10.jpg&f=1&nofb=1)
