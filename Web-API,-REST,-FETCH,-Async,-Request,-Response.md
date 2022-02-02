@@ -1,2 +1,3 @@
 * [Web API](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/templates/about_us/rebecca.html#:~:text=family%3A%20Cambria%2C%20serif%22%3E-,%3Ch2%3ENBA%20Teams%3C/h2%3E,%3C/div%3E,-%7B%25%20endblock%20%25%7D), REST, FETCH, Async, Request, Response
 1. Web API: full name-Application program interface, an interface that helps programmers to interact with their products.
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmiro.medium.com%2Fmax%2F1189%2F1*2ButIBBk8OBypIt8eLyyvw.png&f=1&nofb=1)
