@@ -1,2 +1,3 @@
 * [CRUD](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/crud/model.py)
 1. CRUD: full name-"Create, Read, Update, Delete". For example, I **create** a list with numbers and **read** the numbers in the list, and I can **update** (add) a new number into the list, and also I can **delete** the number in the list.
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fres.cloudinary.com%2Fpracticaldev%2Fimage%2Ffetch%2Fs--O2cjB-id--%2Fc_imagga_scale%2Cf_auto%2Cfl_progressive%2Ch_420%2Cq_auto%2Cw_1000%2Fhttps%3A%2F%2Fthepracticaldev.s3.amazonaws.com%2Fi%2Fa3exuz06e9h212pandfr.png&f=1&nofb=1)
